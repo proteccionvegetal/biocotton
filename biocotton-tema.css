@@ -1,8 +1,9 @@
-.bc-theme-host { column-gap: 8px; }
+.bc-theme-actions{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:1px clamp(8px,2vw,24px);min-width:0}
+.bc-theme-actions[hidden]{display:none!important}
+.hero-page-actions:has(>.bc-theme-toggle),.growth-page-actions:has(>.bc-theme-toggle){column-gap:6px}
+body.growth-page .growth-page-actions>.bc-theme-toggle{width:30px;height:30px;min-height:30px;border-radius:6px}
 .bc-theme-toggle { display:inline-grid; place-items:center; flex:none; width:32px; height:32px; min-height:32px; padding:0; border:1px solid #90bbae; border-radius:8px; background:#f5faf7; color:#214b3c; font:700 20px/1 system-ui,sans-serif; cursor:pointer; }
 .bc-theme-toggle:is(:hover,:focus-visible) { background:#d3e9df; outline:2px solid #59aa8d; outline-offset:2px; }
-header.bc-theme-host { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; }
-header.bc-theme-host > .bc-theme-toggle { margin-inline-start:auto; }
 html[data-theme="dark"] { color-scheme:dark; --bc-bg:#101b18; --bc-card:#192b25; --bc-soft:#223a31; --bc-line:#426254; --bc-ink:#e2f3e9; --bc-muted:#b4cfbf; --bc-link:#93e2ba; --forest:#183f32; --forest-2:#29634d; --mint:var(--bc-soft); --sage:var(--bc-soft); --canvas:var(--bc-bg); --ink:var(--bc-ink); --muted:var(--bc-muted); --line:var(--bc-line); --surface:var(--bc-card); --shadow:0 5px 22px #06120d66; background:var(--bc-bg); color:var(--bc-ink); }
 html[data-theme="dark"] body, html[data-theme="dark"] body:has(.hero-ensayo:not([hidden])) { background:var(--bc-bg); color:var(--bc-ink); }
 html[data-theme="dark"] :is(.encabezado-institucional,.encabezado-foto,body:has(.hero-ensayo:not([hidden])) > .encabezado-institucional,.wrap > header.head) { background:#1b3d31; color:var(--bc-ink); border-color:var(--bc-line); }
@@ -14,4 +15,4 @@ html[data-theme="dark"] :is(.hero-copy,#inicio .copy,.documento-panel,.doc-index
 html[data-theme="dark"] :is(.documento-tabs,#germinacion .germ-tabs,.doc-result-table th,body:has(.layout) th,body:has(.layout) tbody tr:is(:hover,.active),.doc-result-table tbody tr:nth-child(even),#charts .height-soil > h4,.portal-nav strong,.variable-unidad,.doc-badge,body.growth-page .growth-page-actions) { background:var(--bc-soft); color:var(--bc-ink); border-color:var(--bc-line); }
 html[data-theme="dark"] :is(.hero-page-actions .fullscreen-toggle,body.growth-page .growth-page-actions #ampliarPagina,.bc-theme-toggle,.documento-tabs button:not([aria-selected="true"]),#germinacion .germ-tabs button:not([aria-selected="true"]),.consulta-actions select,.consulta-card button:not([aria-selected="true"]):not([type="submit"]),.consulta-details summary,#consultaBanco button,.consulta-recursos .consulta-help,.curve-tabs button:not([aria-selected="true"]),.paginador button,.barra-presentacion a,.presentacion .entradas-ensayos a,.sitio-ampliacion button,.sitio-ampliacion-zoom,body:has(.layout) :is(button:not([aria-pressed="true"]):not(#openReview),select),.germ-panel select,.doc-curvas-controls select,#accesoPresentacion input) { background:var(--bc-soft); color:var(--bc-ink); border-color:var(--bc-line); }
 html[data-theme="dark"] .bc-theme-toggle:is(:hover,:focus-visible) { background:#356957; }
-@media print { .bc-theme-toggle { display:none!important; } }
+@media print { .bc-theme-toggle,.bc-theme-actions { display:none!important; } }
